@@ -4,7 +4,7 @@
 ![Environment](https://img.shields.io/badge/env-windows-0078D6?style=for-the-badge&logo=windows)
 ![Quality](https://img.shields.io/badge/quality-zero--clutter-brightgreen?style=for-the-badge)
 
-The Dev Kit is the repository's isolated build and diagnostics layer for ParrotBoost Professional v1.2.6 Stable. Its purpose is to provide predictable local automation without leaving unnecessary build artifacts in the source tree.
+The Dev Kit is the repository's isolated build and diagnostics layer for ParrotBoost Professional v3.1.5. Its purpose is to provide predictable local automation without leaving unnecessary build artifacts in the source tree.
 
 ## Overview
 
