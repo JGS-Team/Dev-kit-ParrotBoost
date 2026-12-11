@@ -25,7 +25,7 @@ for ($i = 1; $i -le $Iterations; $i++) {
     Write-Host "Iteration ${i}/${Iterations}: $ExePath"
 
     $stopwatch = [System.Diagnostics.Stopwatch]::StartNew()
-    $process = Start-Process -FilePath $ExePath -PassThru
+    $process = Start-Process -FilePath $ExePath -ArgumentList "--no-elevate" -PassThru
 
     try {
         $deadline = (Get-Date).AddSeconds($ReadyTimeoutSeconds)
